@@ -46,7 +46,7 @@
     highUtility: 0.75,      // explanation label "strength" (Task 4, section 5.4)
     lowUtility: 0.30,       // explanation label "weakness"
     tieTolerance: 1e-9,     // scores closer than this share a rank
-    // "Nearly identical" threshold in points. Provisional value, needs team approval (Task 5, section 2).
+    // "Nearly identical" threshold in points (Task 5, section 2).
     closeScorePoints: 0.5
   };
 

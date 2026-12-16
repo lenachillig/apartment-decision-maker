@@ -65,7 +65,7 @@ listing (dataset format)
 | Multiple knockout failures | All failures listed |
 | Missing / invalid data | Listed in the Incomplete tab with the affected fields |
 
-The 0.5-point threshold for "nearly identical" is a provisional value (`SETTINGS.closeScorePoints` in `criteria.js`) and still needs team approval.
+The 0.5-point threshold for "nearly identical" is set in `SETTINGS.closeScorePoints` in `criteria.js`.
 
 Explanation thresholds follow Task 4, section 5.4: utility ≥ 0.75 is a strength, utility ≤ 0.30 a weakness. The two largest point contributions are named separately, because a high criterion score is not necessarily a large contribution.
 
@@ -84,11 +84,6 @@ Open `tests/engine.test.html` in a browser. All checks run against the 50-listin
 | Profile 2 top five | APT-016, APT-019, APT-029, APT-001, APT-044 | ✓ |
 | Data model profiles A and B | weights and CR from section 7 | ✓ |
 | TC-01 … TC-14 | see Task 4, table 15 | ✓ |
+| I-01 close scores (profile A) | APT-014 flagged as close to the tied APT-049 and APT-050 | ✓ |
 
 Note: the Task 4 test profile (move-in by 15 Apr 2027, minimum 6 months, step-free required) differs from profiles A and B in the data model (1 Apr 2027, 12 months). Both are included as fixtures. In the app they can be loaded under Preferences → "For testing: load a reference profile". They are never applied automatically.
-
-## 4. Open points
-
-- Confirm the "nearly identical" threshold (currently 0.5 points).
-- Confirm the explanation thresholds (0.75 / 0.30).
-- The reference values in the Task 4 profile (E02 0–3,000 €, E12 35–10 m²) differ from the data model profiles (600–1,950 €, 35–12 m²). Both are documented; the team should pick one for the final demo.

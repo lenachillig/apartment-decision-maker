@@ -14,6 +14,10 @@ The decision process has two stages: knockout filter (5 hard criteria) → AHP w
 
 Further pages: **All Apartments** (search and status filter), **Favorites** (side-by-side comparison) and **Good to Know**.
 
+## Live version
+
+https://lenachillig.github.io/apartment-decision-maker/ (GitHub Pages, published from the `main` branch)
+
 ## Run locally
 
 Open `index.html` in a web browser, or serve the folder with VS Code Live Server. No dependencies or build step are required. Data is saved in the browser's local storage only.
@@ -22,7 +26,7 @@ To try the full flow quickly: *Load test dataset* in step 1, then *For testing: 
 
 ## Tests
 
-Open `tests/engine.test.html` in a browser. It checks the engine against the reference values of the Task 4 specification (weights, consistency ratio, the 30/2/4/14 partition, the worked example and the top five for both profiles) and the edge cases from Task 5.
+Open `tests/engine.test.html` in a browser. Its 41 checks test the engine against the reference values of the Task 4 specification (weights, consistency ratio, the 30/2/4/14 partition, the worked example and the top five for both profiles) and the edge cases from Task 5, including the regression test for the close-score fix (I-01).
 
 ## Design template
 
