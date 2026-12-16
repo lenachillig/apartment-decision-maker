@@ -1,6 +1,6 @@
 # Data Model
 
-Status: draft for team review
+Status: final
 
 This document describes the building blocks of the ApartmentWise decision support system and which information belongs where. It does not contain code or formulas. The calculation rules are defined in the Task 4.0 specification (Weighting and Scoring Logic).
 
